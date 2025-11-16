@@ -1,0 +1,11 @@
+id,name,email,age,city,department,salary
+1,John Doe,john.doe@example.com,30,New York,Engineering,75000
+2,Jane Smith,jane.smith@example.com,28,San Francisco,Marketing,65000
+3,Mike Johnson,mike.j@example.com,35,Chicago,Sales,70000
+4,Sarah Williams,sarah.w@example.com,32,Boston,Engineering,80000
+5,Tom Brown,tom.brown@example.com,29,Seattle,Product,72000
+6,Emily Davis,emily.d@example.com,31,Austin,Design,68000
+7,David Wilson,david.w@example.com,27,Denver,Engineering,73000
+8,Lisa Anderson,lisa.a@example.com,33,Portland,Marketing,67000
+9,Robert Taylor,robert.t@example.com,36,Miami,Sales,71000
+10,Jennifer Lee,jennifer.l@example.com,30,Atlanta,HR,64000
